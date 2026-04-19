@@ -1,0 +1,11 @@
+{
+  "name": "telegram",
+  "description": "Telegram channel for Claude Code — fork of 0.0.5 with permission-relay disabled, typing indicator pumped, and heartbeat written for external supervision.",
+  "version": "0.0.5-grundex.2",
+  "keywords": [
+    "telegram",
+    "messaging",
+    "channel",
+    "mcp"
+  ]
+}

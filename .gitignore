@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+
+# Build / dev-session reports (not intended for publication)
+BUILD_REPORT_*.md
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp

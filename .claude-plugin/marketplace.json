@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "grundex-plugins",
+  "description": "A personal marketplace holding patched forks of Claude Code plugins. Small, targeted changes to upstream behavior where the defaults don't fit a long-lived headless-session setup.",
+  "owner": {
+    "name": "Mikey Grund",
+    "email": "michael@grundex.co"
+  },
+  "plugins": [
+    {
+      "name": "telegram",
+      "description": "Fork of claude-plugins-official/telegram with three patches: (1) drop the experimental permission-relay capability so sessions running --dangerously-skip-permissions don't spam Telegram with prompts, (2) keep the typing indicator alive while Claude is working, (3) write a heartbeat file for external-watchdog supervision.",
+      "category": "productivity",
+      "source": "./plugins/telegram"
+    }
+  ]
+}
